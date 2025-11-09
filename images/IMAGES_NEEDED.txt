@@ -1,0 +1,66 @@
+# Image Files Required
+
+This document lists all image files referenced in the website. Please add optimized images to the `images/` folder with the following names:
+
+## Home Page (index.html)
+- solar-panels-hero.jpg (Carousel slide 1 - 1920x500px recommended)
+- inverter-hero.jpg (Carousel slide 2 - 1920x500px recommended)
+- installation-hero.jpg (Carousel slide 3 - 1920x500px recommended)
+- solar-energy-main.jpg (Hero section - 800x600px recommended)
+- service-solar-panels.jpg (Service card - 400x300px recommended)
+- service-inverters.jpg (Service card - 400x300px recommended)
+- service-maintenance.jpg (Service card - 400x300px recommended)
+
+## About Us Page (about.html)
+- company-history.jpg (History section - 800x600px recommended)
+- team-member-1.jpg (Team card - 400x400px recommended, square format)
+- team-member-2.jpg (Team card - 400x400px recommended, square format)
+- team-member-3.jpg (Team card - 400x400px recommended, square format)
+
+## Gallery Page (gallery.html)
+
+### Solar Panels Category
+- solar-panel-1.jpg (Gallery item - 400x300px recommended)
+- solar-panel-2.jpg (Gallery item - 400x300px recommended)
+- solar-panel-3.jpg (Gallery item - 400x300px recommended)
+- solar-panel-4.jpg (Gallery item - 400x300px recommended)
+- solar-panel-5.jpg (Gallery item - 400x300px recommended)
+- solar-panel-6.jpg (Gallery item - 400x300px recommended)
+
+### Inverters Category
+- inverter-1.jpg (Gallery item - 400x300px recommended)
+- inverter-2.jpg (Gallery item - 400x300px recommended)
+- inverter-3.jpg (Gallery item - 400x300px recommended)
+- inverter-4.jpg (Gallery item - 400x300px recommended)
+- inverter-5.jpg (Gallery item - 400x300px recommended)
+- inverter-6.jpg (Gallery item - 400x300px recommended)
+
+### Service Teams Category
+- team-installation-1.jpg (Gallery item - 400x300px recommended)
+- team-installation-2.jpg (Gallery item - 400x300px recommended)
+- team-installation-3.jpg (Gallery item - 400x300px recommended)
+- team-maintenance-1.jpg (Gallery item - 400x300px recommended)
+- team-maintenance-2.jpg (Gallery item - 400x300px recommended)
+- team-maintenance-3.jpg (Gallery item - 400x300px recommended)
+
+### Additional Products/Services
+- battery-storage.jpg (Gallery item - 400x300px recommended)
+- monitoring-system.jpg (Gallery item - 400x300px recommended)
+- rack-mounting.jpg (Gallery item - 400x300px recommended)
+- wiring-accessories.jpg (Gallery item - 400x300px recommended)
+- solar-chargers.jpg (Gallery item - 400x300px recommended)
+- consultation.jpg (Gallery item - 400x300px recommended)
+
+## Image Optimization Guidelines
+- Use JPEG format for photographs
+- Compress images to reduce file size while maintaining quality
+- Use WebP format if browser support is available (optional)
+- Ensure all images have appropriate alt text (already included in HTML)
+- Recommended max file size: 200KB per image for web performance
+
+## Note
+If you have images from the original website (hitechskyenergy.com) or screenshots, please optimize and add them to the images folder with the names listed above. You can use tools like:
+- ImageOptim (Mac)
+- TinyPNG / TinyJPG (Online)
+- GIMP or Photoshop for resizing and compression
+

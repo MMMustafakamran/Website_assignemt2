@@ -1,0 +1,455 @@
+/* ============================================
+   HiTechSkyEnergy - Custom Stylesheet
+   Modern redesign with Bootstrap 5
+   ============================================ */
+
+/* ============================================
+   COLOR PALETTE
+   Modern energy/tech theme with professional blues and vibrant accents
+   ============================================ */
+:root {
+  /* Primary Colors - Deep professional blue for trust and technology */
+  --primary-color: #005f99;
+  --primary-dark: #004d7a;
+  --primary-light: #0077c2;
+  
+  /* Secondary Colors - Teal/cyan for energy and innovation */
+  --secondary-color: #00a8cc;
+  --secondary-dark: #0088a8;
+  --secondary-light: #00c8f0;
+  
+  /* Accent Colors - Orange/yellow for energy and action */
+  --accent-color: #ffa500;
+  --accent-dark: #e69400;
+  --accent-light: #ffb833;
+  
+  /* Neutral Colors */
+  --light-gray: #f8f9fa;
+  --medium-gray: #6c757d;
+  --dark-gray: #212529;
+  --white: #ffffff;
+  --black: #000000;
+  
+  /* Semantic Colors */
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+  --info-color: #17a2b8;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   Clear hierarchy with readable fonts and proper spacing
+   ============================================ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-gray);
+  font-size: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+/* Improve readability with better spacing */
+p {
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+/* ============================================
+   SPACING & LAYOUT
+   Consistent spacing using Bootstrap utilities + custom adjustments
+   ============================================ */
+.section-padding {
+  padding: 4rem 0;
+}
+
+.section-padding-sm {
+  padding: 2rem 0;
+}
+
+/* ============================================
+   NAVIGATION BAR
+   Modern, sticky navbar with hover effects
+   ============================================ */
+.navbar {
+  background-color: var(--white) !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--primary-color) !important;
+}
+
+.navbar-nav .nav-link {
+  color: var(--dark-gray) !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+  font-weight: 600;
+}
+
+/* ============================================
+   FOOTER
+   Sticky footer that stays at bottom even on short pages
+   ============================================ */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  flex-shrink: 0;
+  background-color: var(--dark-gray);
+  color: var(--white);
+  padding: 3rem 0 1rem;
+  margin-top: auto;
+}
+
+footer h5 {
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+footer a {
+  color: var(--light-gray);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--secondary-color);
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 1rem;
+  font-size: 1.5rem;
+  color: var(--white);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--secondary-color);
+  transform: translateY(-3px);
+}
+
+/* ============================================
+   CAROUSEL / SLIDER
+   Home page image slider with modern styling
+   ============================================ */
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+/* ============================================
+   CARDS
+   Modern card design with hover effects
+   ============================================ */
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 2rem;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-dark);
+  border-color: var(--secondary-dark);
+}
+
+/* ============================================
+   GALLERY / PRODUCTS PAGE
+   Grid layout with hover effects
+   ============================================ */
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-category {
+  margin-bottom: 3rem;
+}
+
+.gallery-category h2 {
+  border-bottom: 3px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+/* ============================================
+   CONTACT FORM
+   Clean, modern form styling
+   ============================================ */
+.contact-form {
+  background-color: var(--light-gray);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-control {
+  border: 2px solid #dee2e6;
+  border-radius: 4px;
+  padding: 0.75rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(0, 95, 153, 0.25);
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--dark-gray);
+  margin-bottom: 0.5rem;
+}
+
+.btn-submit {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Google Maps embed styling */
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  height: 400px;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ============================================
+   ABOUT US PAGE
+   Enhanced content sections with better spacing
+   ============================================ */
+.about-section {
+  margin-bottom: 3rem;
+}
+
+.team-card {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.team-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 4px solid var(--primary-color);
+}
+
+.mission-vision {
+  background-color: var(--light-gray);
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   Mobile-first approach with breakpoint adjustments
+   ============================================ */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  .carousel-item img {
+    height: 300px;
+  }
+  
+  .section-padding {
+    padding: 2rem 0;
+  }
+  
+  .gallery-item img {
+    height: 200px;
+  }
+  
+  .contact-form {
+    padding: 1.5rem;
+  }
+  
+  .map-container {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+  
+  .carousel-caption {
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  footer {
+    padding: 2rem 0 1rem;
+    text-align: center;
+  }
+  
+  .social-icons {
+    margin-top: 1rem;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   Additional helper classes for spacing and styling
+   ============================================ */
+.text-primary-custom {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary-custom {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-light-custom {
+  background-color: var(--light-gray) !important;
+}
+
+.shadow-custom {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Image optimization - ensure images don't overflow */
+img {
+  max-width: 100%;
+  height: auto;
+}
+

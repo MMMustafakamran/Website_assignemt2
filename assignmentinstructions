@@ -1,0 +1,59 @@
+Assignment#2 Web Programming Fall-2025
+Title: Website Redesign & Enhancement – HiTechSkyEnergy (Static Site)
+Objective: Using HTML, CSS and Bootstrap, redesign the existing site https://www.hitechskyenergy.com/
+to make it visually appealing, user-friendly and responsive. You must keep the content (text/image
+information) but improve the layout, styling, and user experience.
+Requirements:
+ Create a 4-page static website:
+ Home
+ About Us
+ Products/Services (or Gallery)
+ Contact Us
+ Use Bootstrap for responsiveness. Ensure looking good on mobile, tablet and desktop.
+ Improve the color scheme (choose a modern palette), typography, spacing and visual hierarchy
+to attract users.
+ Add an image slider or carousel on the Home page to showcase key images.
+ Improve the navigation bar and footer: consistent across pages, add social media icons, include
+company address, contact info.
+ On “Gallery/Products” page: restructure content into categories (e.g., Solar Panels, Inverters,
+Service Teams) with headings and grids of images.
+ On “About Us” page: enrich the content (history, mission, vision, key team members) and
+ensure footer stays at bottom even if content is short.
+ On “Contact Us” page: include a contact form (Name, Email, Message), embed a Google Map
+of the company location, and style the form cleanly.
+ Improve accessibility: use semantic HTML tags, meaningful alt text for images, ensure color
+contrast is good.
+ Ensure that the site performs reasonably (optimize images, ensure mobile friendliness).
+
+Assignment#2 Web Programming Fall-2025
+Issues to Resolve:
+
+ Outdated color palette and poor visual hierarchy (makes the site look basic and less professional).
+ Text is too dense in places and lacks spacing or clear typographic hierarchy.
+ Navigation and footer are minimal/under-styled — social links or contact details missing or not
+prominent.
+ No image slider/carousel to highlight key products or services.
+ Gallery/Products page lacks categorization; images are poorly organized.
+ On pages with less content, the footer appears mid-page rather than staying at bottom.
+ Mobile responsiveness may not be optimal (images may overflow, small fonts, spacing issues).
+ Lack of visual cues to engage users (e.g., hover effects, modern cards, iconography).
+ Contact form style is minimal (could be improved) and Google Map embed is missing.
+Deliverables:
+Your application will consist of the following core components:
+ A zipped folder or repository with four .html files, a css/ folder for custom CSS, and
+images/ folder with optimized images.
+ Use Bootstrap (version 4 or 5) — no other front-end frameworks (e.g., React) for this
+assignment.
+ Provide a short README (or submit in doc) listing what changes you made (color palette,
+typography, major layout changes, etc.).
+ Include comments in your custom CSS explaining any major decisions (e.g., “/* custom
+palette: primary = #005f99 */”).
+Evaluation Criteria:
+
+ Overall design & visual appeal – 30%
+ Responsiveness & mobile compatibility – 25%
+ Organization of content & categorization – 20%
+ Use of Bootstrap components & improvements (slider, cards, nav/footer) – 15%
+
+Assignment#2 Web Programming Fall-2025
+ Clean code & documentation (comments, README, image optimization) –
